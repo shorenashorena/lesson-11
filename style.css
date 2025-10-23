@@ -87,8 +87,27 @@ ul {
     padding: 0 1vw;
     line-height: 2;
 }
-
-
+.footer-col h3 {
+    font-size: 1.8vw;
+    font-weight: 700;
+    margin-bottom: 2vh;
+    border-bottom: 2px solid white; 
+    padding-bottom: 0.5vh;
+}
+.footer-col p {
+    font-size: 1vw; 
+}
+.footer-col p i {
+    margin-right: 10px; 
+    color: white; 
+}
+.links-col li a {
+    font-size: 1vw;
+    transition: color 0.3s;
+}
+.links-col li a:hover {
+    color: royalblue; 
+}
 @media screen and (max-width: 768px) { 
     .main-header {
         flex-direction: column; 
@@ -112,7 +131,7 @@ ul {
         font-size: 5vw;
     }
         .links-col li a,
-    .footer-col p {
+        .footer-col p {
         font-size: 3.5vw;
     }
 }
